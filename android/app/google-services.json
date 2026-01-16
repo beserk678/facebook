@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "221698489480",
+    "project_id": "device-streaming-f05fa1e8",
+    "storage_bucket": "device-streaming-f05fa1e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221698489480:android:df7402dbd025311dc3333d",
+        "android_client_info": {
+          "package_name": "com.example.lab_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSLMeu7qJ8A7Lcl8X5VV_wmV4kVHI1Z-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
